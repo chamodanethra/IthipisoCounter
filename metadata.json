@@ -1,0 +1,6 @@
+{
+  "name": "Ithipiso Counter",
+  "description": "An advanced Buddhist chant counter that listens and automatically counts your Ithipiso verse repetitions live without screen taps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
